@@ -1,0 +1,16 @@
+C:\Users\shogi\Desktop\bazy danych projekt\OnlineStore\OnlineStore.Tests\bin\Debug\net8.0\OnlineStore.Tests.deps.json
+C:\Users\shogi\Desktop\bazy danych projekt\OnlineStore\OnlineStore.Tests\bin\Debug\net8.0\OnlineStore.Tests.dll
+C:\Users\shogi\Desktop\bazy danych projekt\OnlineStore\OnlineStore.Tests\bin\Debug\net8.0\OnlineStore.Tests.pdb
+C:\Users\shogi\Desktop\bazy danych projekt\OnlineStore\OnlineStore.Tests\bin\Debug\net8.0\OnlineStore.Data.dll
+C:\Users\shogi\Desktop\bazy danych projekt\OnlineStore\OnlineStore.Tests\bin\Debug\net8.0\OnlineStore.Data.pdb
+C:\Users\shogi\Desktop\bazy danych projekt\OnlineStore\OnlineStore.Tests\obj\Debug\net8.0\OnlineStore.Tests.csproj.AssemblyReference.cache
+C:\Users\shogi\Desktop\bazy danych projekt\OnlineStore\OnlineStore.Tests\obj\Debug\net8.0\OnlineStore.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shogi\Desktop\bazy danych projekt\OnlineStore\OnlineStore.Tests\obj\Debug\net8.0\OnlineStore.Tests.AssemblyInfoInputs.cache
+C:\Users\shogi\Desktop\bazy danych projekt\OnlineStore\OnlineStore.Tests\obj\Debug\net8.0\OnlineStore.Tests.AssemblyInfo.cs
+C:\Users\shogi\Desktop\bazy danych projekt\OnlineStore\OnlineStore.Tests\obj\Debug\net8.0\OnlineStore.Tests.csproj.CoreCompileInputs.cache
+C:\Users\shogi\Desktop\bazy danych projekt\OnlineStore\OnlineStore.Tests\obj\Debug\net8.0\OnlineSt.7F4C2870.Up2Date
+C:\Users\shogi\Desktop\bazy danych projekt\OnlineStore\OnlineStore.Tests\obj\Debug\net8.0\OnlineStore.Tests.dll
+C:\Users\shogi\Desktop\bazy danych projekt\OnlineStore\OnlineStore.Tests\obj\Debug\net8.0\refint\OnlineStore.Tests.dll
+C:\Users\shogi\Desktop\bazy danych projekt\OnlineStore\OnlineStore.Tests\obj\Debug\net8.0\OnlineStore.Tests.pdb
+C:\Users\shogi\Desktop\bazy danych projekt\OnlineStore\OnlineStore.Tests\obj\Debug\net8.0\ref\OnlineStore.Tests.dll
+C:\Users\shogi\Desktop\bazy danych projekt\OnlineStore\OnlineStore.Tests\obj\Debug\net8.0\OnlineStore.Tests.sourcelink.json

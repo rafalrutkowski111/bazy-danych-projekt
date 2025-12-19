@@ -1,0 +1,248 @@
+[
+  {
+    "ContainingType": "OnlineStore.API.Controllers.MongoController",
+    "Method": "Clear",
+    "RelativePath": "api/mongo/clear",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineStore.API.Controllers.MongoController",
+    "Method": "AddProduct",
+    "RelativePath": "api/mongo/product",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineStore.API.Controllers.MongoController",
+    "Method": "GetProducts",
+    "RelativePath": "api/mongo/product",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineStore.API.Controllers.MongoController",
+    "Method": "TestDelete",
+    "RelativePath": "api/mongo/tests/delete",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineStore.API.Controllers.MongoController",
+    "Method": "TestInsert",
+    "RelativePath": "api/mongo/tests/insert",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sizes",
+        "Type": "System.Int32[]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineStore.API.Controllers.MongoController",
+    "Method": "TestSelect",
+    "RelativePath": "api/mongo/tests/select",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineStore.API.Controllers.MongoController",
+    "Method": "TestUpdate",
+    "RelativePath": "api/mongo/tests/update",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sizes",
+        "Type": "System.Int32[]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineStore.API.Controllers.PostgresController",
+    "Method": "ClearDatabase",
+    "RelativePath": "api/postgres/clear",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineStore.API.Controllers.PostgresController",
+    "Method": "AddProduct",
+    "RelativePath": "api/postgres/product",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineStore.API.Controllers.PostgresController",
+    "Method": "GetProducts",
+    "RelativePath": "api/postgres/product",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineStore.API.Controllers.PostgresController",
+    "Method": "DeleteTest",
+    "RelativePath": "api/postgres/tests/delete",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineStore.API.Controllers.PostgresController",
+    "Method": "TestInsert",
+    "RelativePath": "api/postgres/tests/insert",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sizes",
+        "Type": "System.Int32[]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineStore.API.Controllers.PostgresController",
+    "Method": "TestSelect",
+    "RelativePath": "api/postgres/tests/select",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineStore.API.Controllers.PostgresController",
+    "Method": "TestUpdate",
+    "RelativePath": "api/postgres/tests/update",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sizes",
+        "Type": "System.Int32[]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineStore.API.Controllers.SqlServerController",
+    "Method": "ClearDatabase",
+    "RelativePath": "api/sql/clear",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineStore.API.Controllers.SqlServerController",
+    "Method": "AddProduct",
+    "RelativePath": "api/sql/product",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineStore.API.Controllers.SqlServerController",
+    "Method": "GetProducts",
+    "RelativePath": "api/sql/product",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineStore.API.Controllers.SqlServerController",
+    "Method": "DeleteTest",
+    "RelativePath": "api/sql/tests/delete",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineStore.API.Controllers.SqlServerController",
+    "Method": "TestInsert",
+    "RelativePath": "api/sql/tests/insert",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sizes",
+        "Type": "System.Int32[]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineStore.API.Controllers.SqlServerController",
+    "Method": "TestSelect",
+    "RelativePath": "api/sql/tests/select",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineStore.API.Controllers.SqlServerController",
+    "Method": "TestUpdate",
+    "RelativePath": "api/sql/tests/update",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sizes",
+        "Type": "System.Int32[]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

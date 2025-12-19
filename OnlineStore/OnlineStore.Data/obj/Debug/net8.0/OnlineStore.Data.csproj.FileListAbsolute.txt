@@ -1,0 +1,15 @@
+C:\Users\shogi\Desktop\bazy danych projekt\OnlineStore\OnlineStore.Data\bin\Debug\net8.0\OnlineStore.Data.deps.json
+C:\Users\shogi\Desktop\bazy danych projekt\OnlineStore\OnlineStore.Data\bin\Debug\net8.0\OnlineStore.Data.runtimeconfig.json
+C:\Users\shogi\Desktop\bazy danych projekt\OnlineStore\OnlineStore.Data\bin\Debug\net8.0\OnlineStore.Data.dll
+C:\Users\shogi\Desktop\bazy danych projekt\OnlineStore\OnlineStore.Data\bin\Debug\net8.0\OnlineStore.Data.pdb
+C:\Users\shogi\Desktop\bazy danych projekt\OnlineStore\OnlineStore.Data\obj\Debug\net8.0\OnlineStore.Data.csproj.AssemblyReference.cache
+C:\Users\shogi\Desktop\bazy danych projekt\OnlineStore\OnlineStore.Data\obj\Debug\net8.0\OnlineStore.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shogi\Desktop\bazy danych projekt\OnlineStore\OnlineStore.Data\obj\Debug\net8.0\OnlineStore.Data.AssemblyInfoInputs.cache
+C:\Users\shogi\Desktop\bazy danych projekt\OnlineStore\OnlineStore.Data\obj\Debug\net8.0\OnlineStore.Data.AssemblyInfo.cs
+C:\Users\shogi\Desktop\bazy danych projekt\OnlineStore\OnlineStore.Data\obj\Debug\net8.0\OnlineStore.Data.csproj.CoreCompileInputs.cache
+C:\Users\shogi\Desktop\bazy danych projekt\OnlineStore\OnlineStore.Data\obj\Debug\net8.0\OnlineStore.Data.dll
+C:\Users\shogi\Desktop\bazy danych projekt\OnlineStore\OnlineStore.Data\obj\Debug\net8.0\refint\OnlineStore.Data.dll
+C:\Users\shogi\Desktop\bazy danych projekt\OnlineStore\OnlineStore.Data\obj\Debug\net8.0\OnlineStore.Data.pdb
+C:\Users\shogi\Desktop\bazy danych projekt\OnlineStore\OnlineStore.Data\obj\Debug\net8.0\OnlineStore.Data.genruntimeconfig.cache
+C:\Users\shogi\Desktop\bazy danych projekt\OnlineStore\OnlineStore.Data\obj\Debug\net8.0\ref\OnlineStore.Data.dll
+C:\Users\shogi\Desktop\bazy danych projekt\OnlineStore\OnlineStore.Data\obj\Debug\net8.0\OnlineStore.Data.sourcelink.json
